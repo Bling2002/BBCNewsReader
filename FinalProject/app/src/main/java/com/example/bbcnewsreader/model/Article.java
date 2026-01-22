@@ -1,10 +1,6 @@
 package com.example.bbcnewsreader.model;
 
-/**
- * Article model for BBC RSS items.
- * Johny Dawahri - 041077284
- * Date: 2026-01-20
- */
+
 public class Article {
 
     private long id;
@@ -39,6 +35,6 @@ public class Article {
 
     @Override
     public String toString() {
-        return title; // ListView shows titles
+        return title;
     }
 }

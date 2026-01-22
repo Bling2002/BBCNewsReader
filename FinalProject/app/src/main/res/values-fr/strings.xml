@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">LecteurBBC</string>
+    <string name="app_title_with_version">Lecteur BBC v%1$s</string>
+
+    <string name="refresh">Actualiser</string>
+    <string name="search_hint">Rechercher des titres…</string>
+    <string name="loading">Chargement du flux BBC…</string>
+    <string name="no_data">Aucune donnée. Vérifiez Internet.</string>
+    <string name="loaded_n">%1$d articles chargés</string>
+
+    <string name="help">Aide</string>
+    <string name="help_main">Tapez pour filtrer les titres.\n\nAppuyez sur Actualiser pour charger.\n\nTouchez un titre pour voir les détails.</string>
+    <string name="help_settings">Écran des paramètres (exemple).</string>
+    <string name="help_about">Écran d’information sur l’application.</string>
+
+    <string name="nav_home">Accueil</string>
+    <string name="nav_favourites">Favoris</string>
+    <string name="nav_settings">Paramètres</string>
+    <string name="nav_about">À propos</string>
+
+    <string name="drawer_open">Ouvrir la navigation</string>
+    <string name="drawer_close">Fermer la navigation</string>
+
+    <string name="status_ready">Prêt</string>
+    <string name="settings_placeholder">Écran des paramètres (exemple)</string>
+    <string name="about_text">Lecteur BBC\n\nCharge le RSS, affiche les détails, ouvre les articles.</string>
+
+    <string name="saved_snackbar">Enregistré dans les favoris </string>
+</resources>
